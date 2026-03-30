@@ -14,7 +14,4 @@ A Streamlit-based web application that simulates a semiconductor manufacturing p
 - **Premium Custom UI** — Dark-themed glassmorphism design with CSS injection and cyber-industrial aesthetic
 ## 📝 Note
 The model `.pth` file is not uploaded to this repository.
-"# NEXUS_Wafer-Fab" 
-"# NEXUS_Wafer-Fab" 
-"# NEXUS_Wafer_Fab" 
 "# NEXUS_Wafer_Fab_SandiskHackathon" 
